@@ -1,0 +1,133 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Portfolio color scheme and variables */
+@layer base {
+  :root {
+    --background: 218 25% 12%;
+    --foreground: 0 0% 95%;
+
+    --card: 218 25% 15%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 218 25% 15%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 188 100% 42%;
+    --primary-foreground: 218 25% 12%;
+
+    --secondary: 218 25% 18%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 218 25% 18%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 188 100% 42%;
+    --accent-foreground: 218 25% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 218 25% 20%;
+    --input: 218 25% 20%;
+    --ring: 188 100% 42%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 218 25% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 188 100% 42%;
+    --sidebar-primary-foreground: 218 25% 12%;
+    --sidebar-accent: 218 25% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 218 25% 20%;
+    --sidebar-ring: 188 100% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-portfolio-dark text-foreground font-sans;
+    background-image: var(--cyber-grid);
+    background-size: var(--grid);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/5 border border-white/10;
+  }
+
+  .cyber-button {
+    @apply relative px-6 py-3 font-medium transition-all duration-300;
+    @apply bg-gradient-to-r from-portfolio-cyan to-portfolio-cyan-light;
+    @apply hover:from-portfolio-cyan-light hover:to-portfolio-cyan;
+    @apply text-portfolio-dark rounded-lg;
+    @apply hover:shadow-lg hover:shadow-portfolio-cyan/25;
+    @apply transform hover:scale-105;
+  }
+
+  .cyber-button-outline {
+    @apply relative px-6 py-3 font-medium transition-all duration-300;
+    @apply border-2 border-portfolio-cyan text-portfolio-cyan;
+    @apply hover:bg-portfolio-cyan hover:text-portfolio-dark;
+    @apply rounded-lg backdrop-blur-sm;
+    @apply hover:shadow-lg hover:shadow-portfolio-cyan/25;
+  }
+
+  .tech-icon {
+    @apply w-12 h-12 p-3 rounded-full transition-all duration-300;
+    @apply bg-portfolio-darker border border-portfolio-cyan/20;
+    @apply hover:border-portfolio-cyan hover:shadow-lg hover:shadow-portfolio-cyan/25;
+    @apply hover:scale-110 cursor-pointer;
+  }
+
+  .project-card {
+    @apply glass-effect rounded-xl p-6 transition-all duration-300;
+    @apply hover:bg-white/10 hover:transform hover:scale-105;
+    @apply hover:shadow-xl hover:shadow-portfolio-cyan/10;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-portfolio-cyan to-portfolio-cyan-light bg-clip-text text-transparent;
+  }
+
+  .floating-shape {
+    @apply absolute opacity-20 pointer-events-none;
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: theme(colors.portfolio.darker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme(colors.portfolio.cyan);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: theme(colors.portfolio.cyan-light);
+}
+
+/* Selection styling */
+::selection {
+  background: theme(colors.portfolio.cyan);
+  color: theme(colors.portfolio.dark);
+}

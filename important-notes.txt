@@ -1,0 +1,140 @@
+
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main> dir
+
+
+    Directory: D:\Coding World\PORTFOLIO\sleek-screen-sampler-main
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----          7/2/2025  10:44 AM                node_modules
+d-----          7/5/2025  12:25 PM                public
+d-----          7/2/2025  12:10 PM                src
+------          7/1/2025  12:18 PM            253 .gitignore
+------          7/1/2025  12:18 PM         198351 bun.lockb
+------          7/1/2025  12:18 PM            413 components.json
+------          7/1/2025  12:18 PM            789 eslint.config.js
+-a----          7/2/2025  10:55 AM           1829 index.html
+------          7/1/2025  12:18 PM             80 postcss.config.js
+------          7/1/2025  12:18 PM           2149 README.md
+------          7/1/2025  12:18 PM           3286 tailwind.config.ts
+------          7/1/2025  12:18 PM            652 tsconfig.app.json
+------          7/1/2025  12:18 PM            381 tsconfig.json
+------          7/1/2025  12:18 PM            481 tsconfig.node.json
+------          7/1/2025  12:18 PM            471 vite.config.ts
+
+
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main> cd public
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main\public> tree /F
+Folder PATH listing for volume New Volume
+Volume serial number is 6A88-3A72
+D:.
+│   favicon.ico
+│   placeholder.svg
+│   robots.txt
+│
+├───images
+│       about-pic4.png
+│       about-pic9.png
+│       about5.png
+│
+└───project_images
+        project1.jpeg
+        project2.png
+        project3.png
+        project4.png
+        project5.png
+
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main\public> cd ..
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main> cd src
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main\src> tree /F
+Folder PATH listing for volume New Volume
+Volume serial number is 6A88-3A72
+D:.
+│   App.css
+│   App.tsx
+│   index.css
+│   main.tsx
+│   vite-env.d.ts
+│
+├───components
+│   │   Navigation.tsx
+│   │
+│   └───ui
+│           accordion.tsx
+│           alert-dialog.tsx
+│           alert.tsx
+│           aspect-ratio.tsx
+│           avatar.tsx
+│           badge.tsx
+│           breadcrumb.tsx
+│           button.tsx
+│           calendar.tsx
+│           card.tsx
+│           carousel.tsx
+│           chart.tsx
+│           checkbox.tsx
+│           collapsible.tsx
+│           command.tsx
+│           context-menu.tsx
+│           dialog.tsx
+│           drawer.tsx
+│           dropdown-menu.tsx
+│           form.tsx
+│           hover-card.tsx
+│           input-otp.tsx
+│           input.tsx
+│           label.tsx
+│           menubar.tsx
+│           navigation-menu.tsx
+│           pagination.tsx
+│           popover.tsx
+│           progress.tsx
+│           radio-group.tsx
+│           resizable.tsx
+│           scroll-area.tsx
+│           select.tsx
+│           separator.tsx
+│           sheet.tsx
+│           sidebar.tsx
+│           skeleton.tsx
+│           slider.tsx
+│           sonner.tsx
+│           switch.tsx
+│           table.tsx
+│           tabs.tsx
+│           textarea.tsx
+│           toast.tsx
+│           toaster.tsx
+│           toggle-group.tsx
+│           toggle.tsx
+│           tooltip.tsx
+│           use-toast.ts
+│
+├───hooks
+│       use-mobile.tsx
+│       use-toast.ts
+│
+├───lib
+│       utils.ts
+│
+└───pages
+        About.tsx
+        Contact.tsx
+        Experience.tsx
+        Home.tsx
+        Index.tsx
+        NotFound.tsx
+        Projects.tsx
+        Skills.tsx
+
+PS D:\Coding World\PORTFOLIO\sleek-screen-sampler-main\src> 
+
+
+color
+#ff8904
+#030712
+
+
+#1a1f2e
+#25c6db
